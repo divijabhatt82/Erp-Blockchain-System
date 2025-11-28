@@ -1,0 +1,2 @@
+employees = {}
+attendance_records = []
